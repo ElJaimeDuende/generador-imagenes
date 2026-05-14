@@ -1,5 +1,92 @@
 [
-  { "nombre": "cheve",        "descripcion": "cerveza belga deliciosa de alta gravedad anejada en barrica, servida en un tulip cup" },
-  { "nombre": "mezcal",        "descripcion": "vaso de mezcal junto con un plato con sal de gusano en un ambiente de verano" },
-  { "nombre": "bourbon",       "descripcion": "vaso elegante servido con el mas fino whyskey de kentucky" }
+  {
+    "nombre": "img-25-area-t1",
+    "descripcion": "Linea de produccion en planta embotelladora de bebidas. Maquinas de llenado y tapado, botellas plasticas en banda transportadora. Trabajadores con casco y chaleco de seguridad monitoreando el equipo. Pallets apilados y cajas en el fondo. Iluminacion industrial de techo alto.",
+    "descripcion2": "Un ejercito de botellas, disciplinadas como soldados romanos, marcha en fila infinita hacia su destino. Las maquinas, titanes de acero que jamas duermen, besan cada tapa con precision quirurgica. Los operadores, generales de este campo de batalla silencioso, vigilan que ninguna botella deserte de la formacion."
+  },
+  {
+    "nombre": "img-26-area-t2",
+    "descripcion": "Interior de un centro de distribucion de gran escala. Racks metalicos altos llenos de pallets con cajas. Operador de montacargas en primer plano. Puertas de anden de carga abiertas al fondo con un trailer siendo cargado. Trabajadores con escaner de mano recogiendo pedidos.",
+    "descripcion2": "Una colmena de acero donde las abejas manejan montacargas. Cada pasillo es una autopista de hormigas que jamas se equivocan de camino. Los paquetes, huevos preciosos que el mundo espera, viajan desde el nido hacia cuatro puntos cardinales del planeta, cargados en ballenas de metal llamadas trailers."
+  },
+  {
+    "nombre": "img-27-area-planning",
+    "descripcion": "Sala de planeacion de cadena de suministro. Analistas frente a pantallas grandes mostrando graficas de pronostico de demanda, inventarios y calendarios de produccion. Uno senala un grafico mientras discute con un colega. Pizarron con plan mensual al fondo.",
+    "descripcion2": "Adivinos modernos que, en lugar de leer el futuro en las estrellas, lo leen en graficas de Excel. Cada curva de demanda es una profecia; cada numero en la pantalla, una advertencia del oraculo. El pizarron detras es el mapa del tesoro que guia al equipo antes de que la tormenta del mercado los encuentre desprevenidos."
+  },
+  {
+    "nombre": "img-28-area-ppm",
+    "descripcion": "Salon de planeacion de produccion en una fabrica. Supervisor revisando tablero de programacion de produccion impreso en la pared. Computadoras con sistemas MRP a los lados. A traves de una ventana de vidrio se ve el piso de manufactura con maquinaria en operacion. Hojas de trabajo en la mesa.",
+    "descripcion2": "Un director de orquesta frente a su partitura mas compleja. Detras del vidrio, cien musicos-maquina esperan la senal. La partitura, ese tablero cruzado de fechas y cantidades, es la diferencia entre una sinfonia perfecta y una cacofonia de paros de linea. Un solo compas equivocado y todo el concierto colapsa."
+  },
+  {
+    "nombre": "img-29-area-comex",
+    "descripcion": "Puerto maritimo con filas de contenedores de carga de colores apilados. En primer plano, oficial de aduana con uniforme revisando documentos en un punto de control. Buque carguero al fondo en muelle de carga. Camiones en fila esperando inspeccion.",
+    "descripcion2": "El guardian del umbral entre dos mundos. Donde el oceano termina y el pais comienza, un hombre con uniforme tiene en sus manos el destino de mil contenedores llenos de suenos empacados. Los barcos, montanas flotantes de metal, traen desde el otro lado del planeta lo que aqui sera desempacado por manos que nunca conoceran quien lo envio."
+  },
+  {
+    "nombre": "img-30-area-transformation",
+    "descripcion": "Sala de conferencia con profesionales de cadena de suministro reunidos alrededor de una mesa con laptops. Un lider presenta en pantalla grande un mapa de ruta de transformacion digital. Post-its en pizarron al fondo con diagramas de flujo de procesos.",
+    "descripcion2": "La sala donde las mariposas deciden dejar de ser orugas. En la pantalla, el mapa hacia una vida nueva; en la mesa, personas que saben que el proceso antiguo ya no alcanza para volar. Los post-its en la pared son promesas escritas a mano: cada uno, un pedazo del cascaron viejo que hay que romper para salir."
+  },
+  {
+    "nombre": "img-31-area-simulacion",
+    "descripcion": "Estacion de trabajo con multiples monitores mostrando simulacion de red logistica con nodos y rutas entre ciudades en un mapa. Diagramas de flujo de rutas y graficas de rendimiento de algoritmos. Pantalla principal con modelo de red de cadena de suministro.",
+    "descripcion2": "Un dios en miniatura mira su universo desde arriba. En la pantalla, ciudades conectadas por hilos luminosos que son rutas de camion; cada nodo, una estrella en su constelacion privada. Mueve una variable y el cosmos entero reacciona: como si apretara un domino y viera caer, uno a uno, todos los almacenes del pais."
+  },
+  {
+    "nombre": "img-32-assessments-list-header",
+    "descripcion": "Varios empleados sentados en escritorios individuales en una sala de evaluacion, trabajando en laptops. Un profesional de RRHH camina entre las filas supervisando. Libros de evaluacion impresos y plumas visibles en los escritorios. Reloj en la pared.",
+    "descripcion2": "La arena donde cada gladiador lleva una laptop en lugar de escudo. El reloj en la pared no marca la hora: marca cuanto tiempo le queda al conocimiento para demostrar que sobrevivira. Cada tecla presionada es una estocada; cada pregunta respondida, un leon vencido. El publico, invisible pero presente, es el futuro profesional de cada uno."
+  },
+  {
+    "nombre": "img-33-take-assessment-start",
+    "descripcion": "Primer plano de manos de un profesional sobre teclado de laptop. Expresion de concentracion y determinacion en el fondo difuso. Escritorio organizado con cuaderno y taza de cafe. Luz de oficina bien iluminada. La persona transmite preparacion y enfoque.",
+    "descripcion2": "El momento antes del salto. Como un corredor en los bloques de salida olimpicos, los dedos apenas tocan el teclado sin haberlo presionado aun. El cafe humea como si el tiempo mismo estuviera contando hacia atras. En la cara: la quietud de quien sabe exactamente para que se ha preparado toda su vida, y sabe que ahora, finalmente, es el momento."
+  },
+  {
+    "nombre": "img-microlearning-pi-d1",
+    "descripcion": "Una balanza de cristal flotante en el centro de la composicion, con cajas translucidas de inventario en un platillo y monedas holograficas en el otro, ambos platillos perfectamente nivelados, lineas de particulas conectando los dos lados, halo central de luz.",
+    "descripcion2": "Una balanza eterna y cristalina donde ningun lado puede ganar. Cajas que suenan con venderse de un lado, monedas que suenan con descansar del otro. La aguja no tiembla porque la politica fue bien calibrada."
+  },
+  {
+    "nombre": "img-microlearning-pi-d2",
+    "descripcion": "Una grafica de lineas holografica con patron de dientes de sierra que cae gradualmente y sube de golpe mostrando ciclos de reposicion, eje X marca tiempo en dias, eje Y marca inventario, lineas de cristal flotando sobre fondo translucido.",
+    "descripcion2": "La sinfonia de los dientes de sierra. Cada caida suave es una venta despachada; cada salto vertical es un transporte llegando al CD. Una partitura sin pentagrama que cuenta la historia del inventario."
+  },
+  {
+    "nombre": "img-microlearning-pi-d3",
+    "descripcion": "Dos relojes cristalinos transparentes flotando lado a lado, uno marcando 3 dias y otro marcando 5 dias, separados por un trailer holografico atascado en bandas de particulas brillantes, tonos cian y coral.",
+    "descripcion2": "El tiempo prometido y el tiempo real, separados por un trailer que llego tarde. Entre los dos relojes hay un vacio llamado desabasto que espera su oportunidad."
+  },
+  {
+    "nombre": "img-microlearning-pi-d4",
+    "descripcion": "Un colchon flotante de cristal translucido formado por cajas apiladas con luz interior, sobre el un calendario holografico mostrando cinco dias de cobertura, lineas de particulas marcando el umbral del Safety Stock como una barrera horizontal por encima.",
+    "descripcion2": "El colchon invisible que separa una operacion viva de un desabasto. Cinco dias traducidos en algo que casi se puede tocar."
+  },
+  {
+    "nombre": "img-microlearning-pi-d5",
+    "descripcion": "Tres lineas horizontales luminosas flotando en un espacio cristalino, una amarilla marcada ROP, una naranja marcada NIVEL MAXIMO, una roja marcada SHELF LIFE, con una linea vertical de inventario de cristal rebotando entre ellas, ambiente holografico oscuro con destellos aqua.",
+    "descripcion2": "Tres techos invisibles que rigen toda decision de compra. La linea vertical baila entre ellos. Cuando los cruza, algo se rompe en el negocio."
+  },
+  {
+    "nombre": "img-microlearning-pi-d6",
+    "descripcion": "Un tablero de mando holografico flotante con tres KPIs visualizados como anillos cristalinos brillando, marcados VLC, OTIF, OOR, particulas de datos fluyendo entre ellos como hilos de luz, paleta cian turquesa coral.",
+    "descripcion2": "El tablero donde una politica mal puesta se traduce en un VLC alto y un OTIF caido. Los numeros no mienten, solo traducen lo que ya estaba mal antes."
+  },
+  {
+    "nombre": "img-microlearning-pi-d7",
+    "descripcion": "Tres figuras translucidas sentadas alrededor de una mesa circular de cristal, etiquetadas CONA, DRP, PLANNING, sobre la mesa una pantalla holografica mostrando una politica de inventario, particulas de luz conectando las tres cabezas.",
+    "descripcion2": "El consejo silencioso donde se decide la politica. Tres miradas distintas convergiendo en un solo numero final que despues regira todo el dia."
+  },
+  {
+    "nombre": "img-microlearning-pi-d8",
+    "descripcion": "Dos manos cristalinas extendidas en el aire, una entregando un PDF holografico etiquetado POLITICA, la otra recibiendo y traduciendolo a ordenes de transporte que salen como tarjetas de luz, lineas de particulas marcando el flujo de informacion.",
+    "descripcion2": "La politica es la partitura. El DRP es la orquesta. Sin la segunda mano, la primera es un PDF muerto que nadie ejecuta."
+  },
+  {
+    "nombre": "img-microlearning-pi-d9",
+    "descripcion": "Un diploma cristalino flotando en el centro con un sello holografico ambar brillante, particulas luminosas y confeti de cristal alrededor, fondo de cielo abierto con tonos blanco perla y aqua, atmosfera de cierre y logro.",
+    "descripcion2": "El momento de cobrar lo aprendido. Una semana y media de inventario en la cabeza, vuelta memoria de largo plazo que ya no se pierde."
+  }
 ]

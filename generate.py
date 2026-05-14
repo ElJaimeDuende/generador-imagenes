@@ -2,6 +2,7 @@ import sys
 sys.stdout.reconfigure(encoding='utf-8')
 
 import openai
+import base64
 import json
 import os
 import requests
@@ -34,10 +35,10 @@ SIZE     = estilo.get("size", "1024x1024")
 QUALITY  = estilo.get("quality", "standard")
 SUFIJO   = estilo.get("sufijo", "")
 
-VALID_SIZES = {"1024x1024", "1792x1024", "1024x1792"}
+VALID_SIZES = {"1024x1024", "1536x1024", "1024x1536", "auto"}
 if SIZE not in VALID_SIZES:
-    print(f"⚠ Tamaño '{SIZE}' no válido. Usando 1024x1024.")
-    SIZE = "1024x1024"
+    print(f"⚠ Tamaño '{SIZE}' no válido para gpt-image-1. Usando 1536x1024.")
+    SIZE = "1536x1024"
 
 # ── RETRY: prompts alternativos si safety filter rechaza ──────────
 FALLBACK_SUFIJO = ", minimalist Japanese art style, no people, serene nature scene"
@@ -62,7 +63,8 @@ print(f"Total:   {len(imagenes)} imágenes\n")
 
 for i, img in enumerate(imagenes):
     nombre      = img["nombre"]
-    descripcion = img["descripcion"]
+    # Prefer descripcion2 (whimsical) when available; fall back to literal descripcion.
+    descripcion = img.get("descripcion2") or img["descripcion"]
     png_path    = OUTPUT_DIR / f"{nombre}.png"
     webp_path   = OUTPUT_DIR / f"{nombre}.webp"
 
@@ -80,13 +82,20 @@ for i, img in enumerate(imagenes):
     for attempt, prompt in enumerate(prompts, 1):
         try:
             response = client.images.generate(
-                model="dall-e-3",
+                model="gpt-image-1",
                 prompt=prompt,
                 size=SIZE,
                 quality=QUALITY,
                 n=1,
             )
-            image_data = requests.get(response.data[0].url).content
+            # gpt-image-1 returns base64-encoded image data, not URL.
+            datum = response.data[0]
+            if getattr(datum, "b64_json", None):
+                image_data = base64.b64decode(datum.b64_json)
+            elif getattr(datum, "url", None):
+                image_data = requests.get(datum.url).content
+            else:
+                raise RuntimeError("Response had neither b64_json nor url field")
 
             with open(png_path, "wb") as f:
                 f.write(image_data)
